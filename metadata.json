@@ -1,0 +1,6 @@
+{
+  "name": "CampusEventX — SZABIST",
+  "description": "Integrated university events management platform for SZABIST featuring event discovery, QR entry permits, venue conflict prevention, approval workflows, budget tracking, and post-event analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

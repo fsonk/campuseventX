@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #09182b;
+  --color-navy-900: #0f294a;
+  --color-navy-800: #173a66;
+  --color-navy-700: #1f5288;
+  --color-navy-100: #e5edf5;
+  --color-navy-50: #f2f6fa;
+
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-line: #e2e6ec;
+  --color-line-strong: #cdd4de;
+  --color-ink: #111827;
+  --color-ink-muted: #525d6d;
+  --color-ink-subtle: #6b7687;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar for horizontal tables */
+.scroll-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background-color: #cdd4de;
+  border-radius: 3px;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb:hover {
+  background-color: #9aa5b5;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-permit,
+  .print-permit * {
+    visibility: visible;
+  }
+  .print-permit {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 32px;
+    box-shadow: none;
+    border: 1px solid #111827;
+  }
+}
